@@ -11,8 +11,7 @@ public class Task1_Even_Odd {
         {
             System.out.println(number + " is even");
         }
-        else
-        {
+        else {
             System.out.println(number + " is odd");
         }
     }
