@@ -11,8 +11,7 @@ public class Task2_Prime_Number {
         int num = scanner.nextInt();
 
         // Assume number is prime initially
-        boolean isPrime = true;
-
+        boolean isPrime = true:
         // Prime numbers are greater than 1
         if (num <= 1) {
             isPrime = false;
